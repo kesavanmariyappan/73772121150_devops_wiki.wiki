@@ -32,8 +32,9 @@
 
 # Jenkins
 ## 1.	Download and install Jenkins in the Ubuntu VM  
-![Screenshot_20231208_100857](https://github.com/kesavanmariyappan/73772121150_devops_wiki/assets/141856198/5fdddab6-e78f-4258-8900-33ef0f854b51)
-![Screenshot_20231208_101006](https://github.com/kesavanmariyappan/73772121150_devops_wiki/assets/141856198/ab3b7c8c-6f22-4d61-b7a2-38f4b3b55398)
+![Screenshot_20231208_100939](https://github.com/kesavanmariyappan/73772121150_devops_wiki/assets/141856198/986cd588-56f0-4722-87a0-9a35c9700e2f)
+![Screenshot_20231208_100954](https://github.com/kesavanmariyappan/73772121150_devops_wiki/assets/141856198/63e1732a-a43f-4f2c-9a03-7ff51305d9c2)
+![Screenshot_20231208_101006](https://github.com/kesavanmariyappan/73772121150_devops_wiki/assets/141856198/a42b1402-085c-4b4f-8e1a-fae569ec13d3)
 ## 2.	Configure Jenkins with the user name of your register number and take the screenshot of the homepage 
 ![Screenshot_20231208_101709](https://github.com/kesavanmariyappan/73772121150_devops_wiki/assets/141856198/b2bee876-9866-4465-92ac-7cf3f1472db0)
 ## 3.	Create a freestyle project with the name of REGISTER_NUMBER_CI_JOB to display your register number using echo command 
@@ -60,9 +61,9 @@ e.	Area of Interest:
 ![Screenshot_20231208_114344](https://github.com/kesavanmariyappan/73772121150_devops_wiki/assets/141856198/033c0566-28cc-45d0-860e-2a3da8ac5301)
 
 
-#Deploy the app in Github Pages via Jenkins 
-# 1.	Create a new freestyle job in Jenkins with the name of REGISTER_NUMBER_REACT_JOB 
-# 2.	Automate the deployment of above created code in this job. The job should be successfully executed 
+# Deploy the app in Github Pages via Jenkins 
+## 1.	Create a new freestyle job in Jenkins with the name of REGISTER_NUMBER_REACT_JOB 
+## 2.	Automate the deployment of above created code in this job. The job should be successfully executed 
 ![Screenshot_20231208_134628](https://github.com/kesavanmariyappan/73772121150_devops_wiki/assets/141856198/62fe248c-185a-47d8-b6a7-a9537476cf8b)
 
 
