@@ -55,7 +55,17 @@ e.	Area of Interest:
 ## 3.	Test the app locally and take the screenshot
 ![Screenshot_20231208_111210](https://github.com/kesavanmariyappan/73772121150_devops_wiki/assets/141856198/af4a548e-7e55-4efd-a681-226250db4266)
 ## 4.	Deploy the same app in Github Pages 
+![Screenshot_20231208_114439](https://github.com/kesavanmariyappan/73772121150_devops_wiki/assets/141856198/b3d1ce84-8c1f-42cf-8fad-e7b385de3dea)
+![image](https://github.com/kesavanmariyappan/73772121150_devops_wiki/assets/141856198/a6023251-d8aa-4951-861e-09072578109f)
 ![Screenshot_20231208_114344](https://github.com/kesavanmariyappan/73772121150_devops_wiki/assets/141856198/033c0566-28cc-45d0-860e-2a3da8ac5301)
+
+
+#Deploy the app in Github Pages via Jenkins 
+# 1.	Create a new freestyle job in Jenkins with the name of REGISTER_NUMBER_REACT_JOB 
+# 2.	Automate the deployment of above created code in this job. The job should be successfully executed 
+![Screenshot_20231208_134628](https://github.com/kesavanmariyappan/73772121150_devops_wiki/assets/141856198/62fe248c-185a-47d8-b6a7-a9537476cf8b)
+
+
 
  
 
